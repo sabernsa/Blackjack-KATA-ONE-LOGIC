@@ -1,0 +1,18 @@
+[
+	{
+		"EstimatedTime": 5,
+		"StepName": "Lisez le sujet de l'étape 1 (Subject_1.txt) et passez les tests de Step1.cs au vert."
+	},
+	{
+		"EstimatedTime": 5,
+		"StepName": "Lisez le sujet de l'étape 2 (Subject_2.txt) et passez les tests de Step2.cs au vert."
+	},
+	{
+		"EstimatedTime": 2,
+		"StepName": "Lisez le sujet de l'étape 3 (Subject_3.txt) et passez les tests de Step3.cs au vert."
+	},
+	{
+		"EstimatedTime": 5,
+		"StepName": "Lisez le sujet de l'étape 4 (Subject_4.txt) et passez les tests de Step4.cs au vert."
+	},
+]
